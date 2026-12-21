@@ -91,6 +91,7 @@ Additionally, in the last section, there are couple of toy datasets shared by re
 | [STEM Bank 26](https://huggingface.co/buckets/ghollyer/STEM-Bank-26) | An Open Dataset of Analytical Scanning Transmission Electron Microscopy Images and Spectra (37,921 STEM images, 4,996 EDS spectrum images and 7,707 EELS spectrum images in the form of Gatan Digital Micrograph files)|
 | [sysTEm](https://github.com/tankylz/sysTEm_dataset) | A materials dataset for elastomeric foam impact mitigating materials |
 | [Ductile Cast Iron Project](https://www.ductilecastironproject.com/) | Dataset of fatigue, mechanical, corrosion and thermal properties and microstructures of ductile cast iron from over 40 scientific papers |
+| [ConcreteBench](https://github.com/Elwyn921/ConcreteBench) | Concrete mix proportions and compressive strength: 69,255 independent tests merged from 81 public deposits, each traced to its source |
 | [nanoHUB](https://nanohub.org/publications/datasets) | Published datasets of several materials |
 | [CHiMAD NIST (TDDFT)](https://acdc.alcf.anl.gov/mdf/detail/kononov_firstprinciples_simulation_graphene_v1.1/) | TDDFT simulations of light-ion irradiated graphene performed with Qbox/Qb@ll |
 | [Mechanical-MNIST](https://github.com/elejeune11/Mechanical-MNIST) | Mechanical-MNIST is a benchmark dataset for mechanical meta-models |
